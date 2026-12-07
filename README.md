@@ -26,6 +26,7 @@ Below are my projects highlighting my skills
 ### Node.js
 - https://github.com/navi9000/construction (express, sequelize)
 - https://github.com/navi9000/parser (nest.js, prisma)
+- https://github.com/navi9000/wildberries (nest.js, redis, wildberries api)
 
 ### Python
 - https://github.com/navi9000/query_list (fastapi)
