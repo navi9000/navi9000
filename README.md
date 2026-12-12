@@ -6,6 +6,10 @@ I worked for ITSports, a digital company from Moscow, Russia. Here's their offic
 
 Below are my projects highlighting my skills
 
+### Node.js
+- https://github.com/navi9000/construction (express, sequelize)
+- https://github.com/navi9000/parser (nest.js, prisma)
+
 ### React
 - https://github.com/navi9000/only Live: https://navi9000.github.io/only/ (swiper, gsap, webpack)
 - https://github.com/navi9000/favorite Live: https://navi9000.github.io/favorite/ (ant design, rtk query, vite)
@@ -22,11 +26,6 @@ Below are my projects highlighting my skills
 - https://github.com/navi9000/cards Live: https://cards-black-eight.vercel.app/
 - https://github.com/navi9000/crowd Live: https://navi9000.github.io/crowd/
 - https://github.com/navi9000/bear_club (mvc, rollup) Live: https://navi9000.github.io/bear_club/
-
-### Node.js
-- https://github.com/navi9000/construction (express, sequelize)
-- https://github.com/navi9000/parser (nest.js, prisma)
-- https://github.com/navi9000/wildberries (nest.js, redis, wildberries api)
 
 ### Python
 - https://github.com/navi9000/query_list (fastapi)
